@@ -1,0 +1,195 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=big5">
+<title>iOakafe POS App</title>
+<!-- 將此樣式放入 <head> -->
+<style>
+  .photo-box {
+    color: #333;           /* 稍微深灰比純黑更耐看 */
+    font-family: sans-serif;
+    line-height: 2;        /* 增加標題與圖片間的呼吸感 */
+  }
+  .display-photo {
+    width: 100%;           /* 手機版自動縮放 */
+    max-width: 1000px;     /* 電腦版最大尺寸 */
+    height: auto;          /* 核心：確保比例永遠正確不變形 */
+    display: block;        /* 移除圖下方多餘間隙 */
+    border-radius: 4px;    /* 選配：微圓角讓照片更有質感 */
+  }
+.functions-container {
+    padding: 10px;
+    font-family: Arial, sans-serif;
+  }
+  .functions-title {
+    color: #000000;
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    display: block;
+  }
+  .function-list {
+    list-style: none; /* 移除預設圓點 */
+    padding-left: 5px;
+    margin: 0;
+  }
+  .function-list li {
+    color: #707070;
+    font-size: 0.9rem;
+    line-height: 1.8;
+    display: flex;
+    align-items: center; /* 讓圖標與文字對齊 */
+    margin-bottom: 4px;
+  }
+  /* 使用 CSS 引入圖標，減少 HTML 重複代碼 */
+  .function-list li::before {
+    content: "";
+    display: inline-block;
+    width: 11px;
+    height: 9px;
+    background: url('image/nc-icon2.gif') no-repeat center;
+    margin-right: 8px; /* 文字與圖標的間距 */
+    flex-shrink: 0;   /* 防止圖標被文字擠壓變形 */
+  }
+</style>
+</head>
+
+<body>
+<table width="100%" border="0">
+<!-------------------------------------表頭區------------------------->
+  <tr><td bgColor=#66CCFF>
+      <table cellSpacing=1 cellPadding=1 width="100%" border=0>
+      <tr><td bgcolor="#99CCFF" width="200" rowSpan=2>
+      <img src="image\logo.png" width="90" height="90"><font color="#000000" size="3">&nbsp;&nbsp;Apple store</font></TD>
+      <td bgcolor="#99CCFF" ><font color="#000000" size="3">&nbsp;&nbsp;Welcome to Oakafe iPOS lite </font></TD>
+      <tr><td bgcolor="#99CCFF"><font color="#000000" size="3">&nbsp;&nbsp;Oakafe iPOS lite App&nbsp;<br>&nbsp;&nbsp;Jun 16, 2026&nbsp;<br></font></TD></tr>
+      </table>
+  </td></tr>
+  </td></tr>
+<!-------------------------------------目的區------------------------->
+  <tr><td
+      <font color="#000000" size="4">&nbsp;Description:</font><BR>
+      <font color="#707070" size="4">&nbsp;&nbsp;&nbsp;&nbsp;For shops selling fewer items, there is a need for a simpler POS system, which is easy to operate andmore affordable. Hence, we slimmed our favourite Oakafe POS, keeping essential functions for small cafes or self-service bistros. Especially for businesses require on-the-spot order and payment, before food delivery/collected.<br>&nbsp;&nbsp;&nbsp;&nbsp;
+Oakafe iPOS lite is easy to learn and operate. All-in-one screen operations so that you can take order easily. Similar to its professional version, app data is stored locally hence business operations will stay uninterrupted even without Internet connection. Furthermore, it is ad-free, has no in-app purchase and no monthly subscription needed.<br>&nbsp;&nbsp;&nbsp;&nbsp;How to realize faster time to market and value with software solutions?<br>&nbsp;&nbsp;&nbsp;&nbsp;Great user-interface.<br>
+<font color="#000000" size="4">&nbsp;Target Businesses:</font><BR>
+<font color="#707070" size="4">&nbsp;&nbsp;&nbsp;&nbsp;Oakafe iPOS lite is designed for restaurants with single cashier and a pay-first-payment flow. For example, Coffe shop, Bistro, Sandwich bar, Taiwan Milk-tea shop, Juice bar etc...</font>
+      <hr width="100%">
+  </td></tr>
+<!-------------------------------------功能說明------------------------->
+  <tr>
+  <td class="functions-container">
+    <span class="functions-title">Functions:</span>
+    <ul class="function-list">
+      <li>Setup 6x12 items for sale.</li>
+       <li>Manage access to the system. Staff access to some functions can be restricted.</li>
+       <li>Review sales performance with built-in reports</li>
+       <li>Offer your customers with different payment methods. Customers can choose to pay by Cash, Vouchers or Credit Card(manual).</li>
+       <li>Print order summary and receipt. (need to purchase suitable receipt printer)</li>
+       <li>Connect to a Cash Drawer. (need to purchase suitable cash drawer)</li>
+    </ul>
+    <hr>
+  </td>
+</tr>
+<!-------------------------------------圖片區------------------------->
+  <tr><td class="photo-box">
+    <strong>HOME</strong><br>
+    <!-- 路徑已修正為正斜線 / -->
+    <img src="image/home.png" alt="Oakafe POS App Photo" class="display-photo">
+    <hr>
+  </td></tr>
+<!-------------------------------------報表區------------------------->
+<tr><td class="photo-box">
+    <strong>OPEN</strong><br>
+    <!-- 路徑已修正為正斜線 / -->
+    <img src="image/menu1.png" alt="Oakafe POS App Photo" class="display-photo">
+    <hr>
+  </td></tr>
+<!-------------------------------------報表區------------------------->
+  <tr><td class="photo-box">
+    <strong>Sales report</strong><br>
+    <!-- 路徑已修正為正斜線 / -->
+    <img src="image/menu2.png" alt="Oakafe POS App Photo" class="display-photo">
+    <hr>
+  </td></tr>
+<!-------------------------------------報表區------------------------->
+  <tr><td class="photo-box">
+    <strong>Maintenance</strong><br>
+    <!-- 路徑已修正為正斜線 / -->
+    <img src="image/menu3.png" alt="Oakafe POS App Photo" class="display-photo">
+    <hr>
+  </td></tr>
+<!-------------------------------------報表區------------------------->
+  <tr><td class="photo-box">
+    <strong>System setup</strong><br>
+    <!-- 路徑已修正為正斜線 / -->
+    <img src="image/menu4.png" alt="Oakafe POS App Photo" class="display-photo">
+    <hr>
+  </td></tr>
+<!-------------------------------------報表區------------------------->
+  <tr><td class="photo-box">
+    <strong>Oakafe</strong><br>
+    <!-- 路徑已修正為正斜線 / -->
+    <img src="image/menu5.png" alt="Oakafe POS App Photo" class="display-photo">
+    <hr>
+  </td></tr>
+<!-------------------------------------報表區------------------------->
+  <tr><td class="photo-box">
+    <strong>Checkout desk</strong><br>
+    <!-- 路徑已修正為正斜線 / -->
+    <img src="image/menu6.png" alt="Oakafe POS App Photo" class="display-photo">
+    <hr>
+  </td></tr>
+<!-------------------------------------報表區------------------------->
+  <tr><td class="photo-box">
+    <strong>Sales detail list</strong><br>
+    <!-- 路徑已修正為正斜線 / -->
+    <img src="image/menu7.png" alt="EcoWood POS App Photo" class="display-photo">
+    <hr>
+  </td></tr>
+<!-------------------------------------報表區------------------------->
+  <tr><td class="photo-box">
+    <strong>Item</strong><br>
+    <!-- 路徑已修正為正斜線 / -->
+    <img src="image/menu8.png" alt="Oakafe POS App Photo" class="display-photo">
+    <hr>
+  </td></tr>
+<!-------------------------------------報表區------------------------->
+  <tr><td class="photo-box">
+    <strong>Option</strong><br>
+    <!-- 路徑已修正為正斜線 / -->
+    <img src="image/menu9.png" alt="Oakafe POS App Photo" class="display-photo">
+    <hr>
+  </td></tr>
+<!-------------------------------------報表區------------------------->
+  <tr><td class="photo-box">
+    <strong>Permission</strong><br>
+    <!-- 路徑已修正為正斜線 / -->
+    <img src="image/menu10.png" alt="Oakafe POS App Photo" class="display-photo">
+    <hr>
+  </td></tr>
+<!-------------------------------------報表區------------------------->
+  <tr><td class="photo-box">
+    <strong>Receipt printer (WiFi)</strong><br>
+    <!-- 路徑已修正為正斜線 / -->
+    <img src="image/menu11.png" alt="Oakafe POS App Photo" class="display-photo">
+    <hr>
+  </td></tr>
+<!-------------------------------------報表區------------------------->
+  <tr><td class="photo-box">
+    <strong>Delete old data</strong><br>
+    <!-- 路徑已修正為正斜線 / -->
+    <img src="image/menu12.png" alt="Oakafe POS App Photo" class="display-photo">
+    <hr>
+  </td></tr>
+<!-------------------------------------報表區------------------------->
+  <tr><td class="photo-box">
+    <strong>Closing for today</strong><br>
+    <!-- 路徑已修正為正斜線 / -->
+    <img src="image/menu13.png" alt="Oakafe POS App Photo" class="display-photo">
+    <hr>
+  </td></tr>
+</table>
+<!-------------------------------------表尾區------------------------->
+<font size="2">Oakafe POS Team&nbsp;&nbsp;<a href="oakafe@gmail.com">For Support please to oakafe@gmail.com</a></font>
+</body>
+</html>
